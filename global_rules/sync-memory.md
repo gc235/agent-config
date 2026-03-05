@@ -1,0 +1,1 @@
+Update your AGENTS.md so you don't make that mistake again.
